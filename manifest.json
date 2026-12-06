@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "android": {
+    "version": "0.1.49",
+    "versionCode": 50,
+    "minimumVersionCode": 50,
+    "notes": "Первый выпуск с проверкой обновлений в приложении.",
+    "sizeBytes": 73889567,
+    "url": "https://github.com/Xantersss/LaptopRemote-Updates/releases/download/android-v0.1.49/LaptopRemote-Android-0.1.49.apk",
+    "sha256": "9bb6346dd7d2ccdc6904b727213b63cb634c448d04c512402bab9d89f8a12fc7"
+  },
+  "windows": {
+    "version": "0.1.65",
+    "minimumVersion": "0.1.65",
+    "notes": "Первый выпуск с проверкой обновлений в приложении.",
+    "sizeBytes": 58103004,
+    "url": "https://github.com/Xantersss/LaptopRemote-Updates/releases/download/windows-v0.1.65/LaptopRemote-Setup-0.1.65-x64.exe",
+    "sha256": "aabba78bf015c0cbf547f57955ee532c58b0071729a21a38c3e4375eee808848"
+  }
+}
